@@ -1,7 +1,3 @@
-##  [Swagger](https://app.swaggerhub.com/apis/teamzjyd/teamzjyd-chat-app/1)
-Account Username: teamzjyd <br />
-Account Password: 5K%AnS&Y)V2(a5}y
-
 ## Routes for Registration
 | URI          |   HTTP Method  |  Request body | Response body                     | Description    |
 | ------------ | -------------- | ------------- | --------------------------------- | -------------- |
