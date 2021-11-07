@@ -105,7 +105,4 @@ Status: {
 ```
 
 # 4. Next Steps
-We will be using MongoDB Atlas as our cloud database service provider and Mongoose dependency to create a schema and handle queries, official mongoose documentation can be found here: [](https://mongoosejs.com/docs/)
-
-
- 
+We will be using MongoDB Atlas as our cloud database service provider and Mongoose dependency to create a schema and handle queries, official mongoose documentation can be found here:[Mongoose](https://mongoosejs.com/docs/)
