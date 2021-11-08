@@ -1,5 +1,6 @@
 It is very important to install MongoDB first before doing any coding with databases and MongoDB. This is a quick guide on how to set up MongoDB and other technologies:
 
+* Local Version (optional)
 **Installing MongoDB:** <br />
 Further details are on this page: https://docs.mongodb.com/manual/installation/ <br />
 For Mac Users:
@@ -23,18 +24,19 @@ This tool allows you to see the table instances just like DB Browser for SQLite
 2. Click on "Download Robo 3T" no need to download Studio 3T
 3. Once Robo3T is downloaded click on the computer icon and "MongoDB Connections" should pop up
 4. Click "Create" to create a new connection (you only need to create 1 connection and could have multiple DBs on that)
-5. Make sure the type is "Direct Connection", Address: localhost, and port is 27017, and Name doesn't matter
+5. Make sure the type is "Direct Connection", Address: localhost and port is 27017, and Name doesn't matter
 6. Click save and make sure it shows on the "MongoDB Connections" pop up
 7. Make sure to run `brew services start mongodb-community@4.4` or else when you try to press "Connect" you will get a network error
-8. Click on "New Connection" or title of you connection and then click "Connect"
+8. Click on "New Connection" or title of your connection and then click "Connect"
 
-**Postman (Optional):** <br />
+* Must Have
+**Postman:** <br />
 This tool is to manually test the JSON requests to the server, this will not replace Jest Testing. Can install Postman via this link: https://www.postman.com/downloads/ no need to create an account
 
 **MongoDB Atlas** <br />
-To use the online db cloud, first, create an account and let Jason know to add you into the project. There will be two: one for deployment and another for testing purposes <br />
+To use the online DB cloud, first, create an account and let Jason know to add you to the project. There will be two: one for deployment and another for testing purposes <br />
 Atlas Account: ethicsteam <br />
-Atlas Password: Sb6PHZm7tv7YDC5n
+Atlas Password: Sb6PHZm7tv7YDC5n <br />
 Atlas dbname: myFirstDatabase
 
 ```
