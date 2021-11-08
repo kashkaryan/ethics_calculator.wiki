@@ -1,6 +1,6 @@
 It is very important to install MongoDB first before doing any coding with databases and MongoDB. This is a quick guide on how to set up MongoDB and other technologies:
 
-* Local Version (optional)
+# Local Version (optional)
 **Installing MongoDB:** <br />
 Further details are on this page: https://docs.mongodb.com/manual/installation/ <br />
 For Mac Users:
@@ -29,7 +29,7 @@ This tool allows you to see the table instances just like DB Browser for SQLite
 7. Make sure to run `brew services start mongodb-community@4.4` or else when you try to press "Connect" you will get a network error
 8. Click on "New Connection" or title of your connection and then click "Connect"
 
-* Must Have
+# Must Have
 **Postman:** <br />
 This tool is to manually test the JSON requests to the server, this will not replace Jest Testing. Can install Postman via this link: https://www.postman.com/downloads/ no need to create an account
 
