@@ -33,13 +33,14 @@ This tool is to manually test the JSON requests to the server, this will not rep
 
 **MongoDB Atlas** <br />
 To use the online db cloud, first, create an account and let Jason know to add you into the project. There will be two: one for deployment and another for testing purposes <br />
-Atlas Account: .... <br />
-Atlas Password: ....
+Atlas Account: ethicsteam <br />
+Atlas Password: Sb6PHZm7tv7YDC5n
+Atlas dbname: myFirstDatabase
 
 ```
-const MongoClient = require('mongodb').MongoClient;
-const uri = "mongodb+srv://<atlas account>:<password>@cluster0.gxavq.mongodb.net/<dbname>?retryWrites=true&w=majority";
-const client = new MongoClient(uri, { useNewUrlParser: true });
+const { MongoClient } = require('mongodb');
+const uri = "mongodb+srv://<atlas account>:<password>@cluster0.nxjub.mongodb.net/myFirstDatabase?retryWrites=true&w=majority";
+const client = new MongoClient(uri, { useNewUrlParser: true, useUnifiedTopology: true });
 client.connect(err => {
   const collection = client.db("test").collection("devices");
   // perform actions on the collection object
