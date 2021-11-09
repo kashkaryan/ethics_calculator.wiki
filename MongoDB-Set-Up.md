@@ -50,3 +50,8 @@ client.connect(err => {
   client.close();
 });
 ```
+
+
+```
+mongoimport --uri mongodb+srv://ethicsteam:Sb6PHZm7tv7YDC5n@cluster0.nxjub.mongodb.net/ethics-app --collection company_has_org --type csv --file company_has_org.csv
+```
