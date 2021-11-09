@@ -51,7 +51,5 @@ client.connect(err => {
 });
 ```
 
-
-```
-mongoimport --uri mongodb+srv://ethicsteam:Sb6PHZm7tv7YDC5n@cluster0.nxjub.mongodb.net/ethics-app --collection company_has_org --type csv --file company_has_org.csv
-```
+**MongoDB Compass** <br />
+This is a computer application of MongoDB Atlas. It has a great UI and easy import of CSV files. After setting up MongoDB Atlas, you can connect to the cloud DB in MongoDB Compass!
