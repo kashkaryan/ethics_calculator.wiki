@@ -31,7 +31,7 @@ This tool allows you to see the table instances just like DB Browser for SQLite
 
 # Must Have
 **Postman:** <br />
-This tool is to manually test the JSON requests to the server, this will not replace Jest Testing. Can install Postman via this link: https://www.postman.com/downloads/ no need to create an account
+This tool is to manually test the HTTP requests to the server and see how the JSON data is returned back. Can install Postman via this link: https://www.postman.com/downloads/ no need to create an account.
 
 **MongoDB Atlas** <br />
 To use the online DB cloud, first, create an account and let Jason know to add you to the project. There will be two: one for deployment and another for testing purposes <br />
