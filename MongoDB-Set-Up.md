@@ -52,4 +52,4 @@ client.connect(err => {
 ```
 
 **MongoDB Compass** <br />
-This is a computer application of MongoDB Atlas. It has a great UI and easy import of CSV files. After setting up MongoDB Atlas, you can connect to the cloud DB in MongoDB Compass!
+This is a computer application of MongoDB Atlas. It has a great UI and easy import of CSV files. After setting up MongoDB Atlas, you can connect to the cloud DB in MongoDB Compass! Can install MongoDB Compass via this link: https://www.mongodb.com/try/download/compass
