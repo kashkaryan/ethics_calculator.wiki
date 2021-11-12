@@ -16,6 +16,5 @@
 
 # Branches
 * main is our deployment branch
-* main-testing is our deployment branch which contains tests <br />
+* main-dev is our deployment branch which contains local environment configurations and tests <br />
 All code should be committed to main-testing first to ensure correct implementation. Then the code will be pushed to our deployment branch.
- 
