@@ -35,14 +35,10 @@ This tool is to manually test the HTTP requests to the server and see how the JS
 
 **MongoDB Atlas** <br />
 To use the online DB cloud, first, create an account and let Jason know to add you to the project. There will be two: one for deployment and another for testing purposes <br />
-Atlas Account: ethicsteam <br />
-Atlas Password: Sb6PHZm7tv7YDC5n <br />
-Atlas dbname: ethics-app <br />
-
-Below is an example code of how to connect the MongoDB in Node.js
+Below is an example code of how to connect the MongoDB in Node.js, for the <info> check the senior design google drive
 ```
 const { MongoClient } = require('mongodb');
-const uri = "mongodb+srv://<atlas account>:<password>@cluster0.nxjub.mongodb.net/<dbname>?retryWrites=true&w=majority";
+const uri = "mongodb+srv://<atlasaccount>:<password>@<clustername>.nxjub.mongodb.net/<dbname>?retryWrites=true&w=majority";
 const client = new MongoClient(uri, { useNewUrlParser: true, useUnifiedTopology: true });
 client.connect(err => {
   const collection = client.db("test").collection("devices");
